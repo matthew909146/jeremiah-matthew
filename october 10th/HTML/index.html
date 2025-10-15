@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Matthew's Car Dealership - Premium Vehicles</title>
+    <link rel="stylesheet" href="../CSS/index.css">
+    <script de src="../js/script.js"></script>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav>
+            <div class="logo">Matthew's Car Dealership</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#inventory">Inventory</a></li>
+                <li><a href="#testimonials">Testimonials</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="auth-buttons">
+                <div class="cart-icon">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <span class="cart-count">0</span>
+                </div>
+                <a href="#loginModal" class="btn btn-login">Login</a>
+                <a href="#signupModal" class="btn btn-signup">Sign Up</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>MATTHEW'S CAR DEALERSHIP</h1>
+            <p>Your Dream Car Awaits</p>
+            <a href="#inventory" class="btn btn-explore">Explore Inventory</a>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="features-container">
+            <div class="feature-box">
+                <div class="feature-icon"><i class="fa-solid fa-car"></i></div>
+                <h3>Premium Selection</h3>
+                <p>Handpicked luxury and performance vehicles from top manufacturers worldwide</p>
+            </div>
+            <div class="feature-box">
+                <div class="feature-icon"><i class="fa-solid fa-dollar-sign"></i></div>
+                <h3>Best Prices</h3>
+                <p>Competitive pricing with flexible financing options tailored to your needs</p>
+            </div>
+            <div class="feature-box">
+                <div class="feature-icon"><i class="fa-solid fa-check"></i></div>
+                <h3>Quality Assured</h3>
+                <p>Every vehicle thoroughly inspected and certified by expert technicians</p>
+            </div>
+            <div class="feature-box">
+                <div class="feature-icon"><i class="fa-solid fa-wrench"></i></div>
+                <h3>After Sales Service</h3>
+                <p>Comprehensive warranty and dedicated maintenance support for your peace of mind</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Inventory Section -->
+    <section class="inventory" id="inventory">
+        <h2>Our Premium Inventory</h2>
+        <p class="inventory-subtitle">Discover excellence in every vehicle</p>
+        <div class="car-grid">
+            <!-- Car 1 -->
+            <div class="car-card">
+                <div class="car-image" style="background: url('https://images.unsplash.com/photo-1617788138017-80ad40651399?w=800&q=80') center/cover;">
+                    <div class="car-badge">ELECTRIC</div>
+                </div>
+                <div class="car-info">
+                    <h1 class="car-name">Tesla Model S</h1>
+                    <p class="car-price">$89,990</p>
+                    <div class="car-details">Electric • Automatic • 405 miles range • 0-60 in 3.1s</div>
+                    <div class="car-actions">
+                        <a href="#teslaDetails" class="btn-details">View Details</a>
+                        <button class="btn-add-cart" onclick="addToCart('Tesla Model S', 89990, this)">🛒</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Car 2 -->
+            <div class="car-card">
+                <div class="car-image" style="background: url('https://images.unsplash.com/photo-1617814076367-b759c7d7e738?w=800&q=80') center/cover;">
+                    <div class="car-badge">SPORT</div>
+                </div>
+                <div class="car-info">
+                    <div class="car-name">BMW M4</div>
+                    <div class="car-price">$74,500</div>
+                    <div class="car-details">Gas • Manual • 473 HP • Twin-Turbo</div>
+                    <div class="car-actions">
+                        <a href="#" class="btn-details">View Details</a>
+                        <button class="btn-add-cart" onclick="addToCart('BMW M4', 74500, this)">🛒</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Car 3 -->
+            <div class="car-card">
+                <div class="car-image" style="background: url('https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?w=800&q=80') center/cover;">
+                    <div class="car-badge">LUXURY</div>
+                </div>
+                <div class="car-info">
+                    <div class="car-name">Mercedes-Benz C-Class</div>
+                    <div class="car-price">$45,900</div>
+                    <div class="car-details">Gas • Automatic • 255 HP • Premium Interior</div>
+                    <div class="car-actions">
+                        <a href="#" class="btn-details">View Details</a>
+                        <button class="btn-add-cart" onclick="addToCart('Mercedes-Benz C-Class', 45900, this)">🛒</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Car 4 -->
+            <div class="car-card">
+                <div class="car-image" style="background: url('https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?w=800&q=80') center/cover;">
+                    <div class="car-badge">EXECUTIVE</div>
+                </div>
+                <div class="car-info">
+                    <div class="car-name">Audi A6</div>
+                    <div class="car-price">$56,200</div>
+                    <div class="car-details">Gas • Automatic • 335 HP • Quattro AWD</div>
+                    <div class="car-actions">
+                        <a href="#" class="btn-details">View Details</a>
+                        <button class="btn-add-cart" onclick="addToCart('Audi A6', 56200, this)">🛒</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Car 5 -->
+            <div class="car-card">
+                <div class="car-image" style="background: url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=800&q=80') center/cover;">
+                    <div class="car-badge">ICONIC</div>
+                </div>
+                <div class="car-info">
+                    <div class="car-name">Porsche 911</div>
+                    <div class="car-price">$106,100</div>
+                    <div class="car-details">Gas • Manual • 379 HP • Sports Exhaust</div>
+                    <div class="car-actions">
+                        <a href="#" class="btn-details">View Details</a>
+                        <button class="btn-add-cart" onclick="addToCart('Porsche 911', 106100, this)">🛒</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Car 6 -->
+            <div class="car-card">
+                <div class="car-image" style="background: url('https://images.unsplash.com/photo-1555215695-3004980ad54e?w=800&q=80') center/cover;">
+                    <div class="car-badge">COMFORT</div>
+                </div>
+                <div class="car-info">
+                    <div class="car-name">Lexus ES 350</div>
+                    <div class="car-price">$42,900</div>
+                    <div class="car-details">Gas • Automatic • 302 HP • Luxury Package</div>
+                    <div class="car-actions">
+                        <a href="#" class="btn-details">View Details</a>
+                        <button class="btn-add-cart" onclick="addToCart('Lexus ES 350', 42900, this)">🛒</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tesla Details Modal -->
+    <div id="teslaDetails" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <a href="#" class="close-modal">&times;</a>
+                <h2>Tesla Model S - Full Specifications</h2>
+                <p>Electric Performance Sedan</p>
+            </div>
+            <div class="modal-body">
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: 2rem;">
+                    <div style="background: linear-gradient(135deg, rgba(102, 126, 234, 0.1) 0%, rgba(118, 75, 162, 0.1) 100%); padding: 1.5rem; border-radius: 15px; text-align: center;">
+                        <div style="font-size: 2.5rem; margin-bottom: 0.5rem;">⚡</div>
+                        <div style="font-weight: bold; color: #1a1a2e; margin-bottom: 0.5rem;">Top Speed</div>
+                        <div style="font-size: 2rem; font-weight: bold; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">200 mph</div>
+                    </div>
+                    <div style="background: linear-gradient(135deg, rgba(102, 126, 234, 0.1) 0%, rgba(118, 75, 162, 0.1) 100%); padding: 1.5rem; border-radius: 15px; text-align: center;">
+                        <div style="font-size: 2.5rem; margin-bottom: 0.5rem;">🚀</div>
+                        <div style="font-weight: bold; color: #1a1a2e; margin-bottom: 0.5rem;">0-60 mph</div>
+                        <div style="font-size: 2rem; font-weight: bold; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">3.1 sec</div>
+                    </div>
+                </div>
+                <div style="background: #f8f9fa; padding: 1.5rem; border-radius: 15px; margin-bottom: 1.5rem;">
+                    <h3 style="color: #1a1a2e; margin-bottom: 1rem;">Performance Details</h3>
+                    <div style="display: flex; justify-content: space-between; padding: 0.8rem 0; border-bottom: 1px solid #e0e0e0;">
+                        <span style="color: #666; font-weight: 600;">Range</span>
+                        <span style="color: #1a1a2e; font-weight: bold;">405 miles</span>
+                    </div>
+                    <div style="display: flex; justify-content: space-between; padding: 0.8rem 0; border-bottom: 1px solid #e0e0e0;">
+                        <span style="color: #666; font-weight: 600;">Horsepower</span>
+                        <span style="color: #1a1a2e; font-weight: bold;">1,020 HP</span>
+                    </div>
+                    <div style="display: flex; justify-content: space-between; padding: 0.8rem 0; border-bottom: 1px solid #e0e0e0;">
+                        <span style="color: #666; font-weight: 600;">Battery</span>
+                        <span style="color: #1a1a2e; font-weight: bold;">100 kWh</span>
+                    </div>
+                    <div style="display: flex; justify-content: space-between; padding: 0.8rem 0;">
+                        <span style="color: #666; font-weight: 600;">Drivetrain</span>
+                        <span style="color: #1a1a2e; font-weight: bold;">Dual Motor AWD</span>
+                    </div>
+                </div>
+                
+                <!-- Buy Now Section -->
+                <div class="buy-section">
+                    <h3>💳 Buy This Car Now</h3>
+                    <form class="payment-form" onsubmit="processPurchase(event, 'Tesla Model S', 89990)">
+                        <div class="form-group">
+                            <label for="cardholder-name">Cardholder Name</label>
+                            <input type="text" id="cardholder-name" placeholder="John Doe" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="card-number">Card Number</label>
+                            <input type="text" id="card-number" placeholder="1234 5678 9012 3456" maxlength="19" required>
+                        </div>
+                        <div class="card-row">
+                            <div class="form-group">
+                                <label for="expiry-date">Expiry Date</label>
+                                <input type="text" id="expiry-date" placeholder="MM/YY" maxlength="5" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="cvv">CVV</label>
+                                <input type="text" id="cvv" placeholder="123" maxlength="3" required>
+                            </div>
+                        </div>
+                        <button type="submit" class="btn-buy-now">Buy Now - $89,990</button>
+                    </form>
+                </div>
+                
+                <a href="#" class="btn-submit" style="margin-top: 1.5rem;">Close</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials" id="testimonials">
+        <h2>What Our Clients Say</h2>
+        <div class="testimonials-container">
+            <div class="testimonial-card">
+                <div class="testimonial-rating">⭐⭐⭐⭐⭐</div>
+                <p class="testimonial-text">"Matthew's Car Dealership made my dream of owning a luxury car come true! The staff was incredibly professional and helpful throughout the entire process."</p>
+                <p class="testimonial-author">— Sarah Johnson</p>
+            </div>
+            <div class="testimonial-card">
+                <div class="testimonial-rating">⭐⭐⭐⭐⭐</div>
+                <p class="testimonial-text">"Best car buying experience ever! Great selection, transparent pricing, and excellent after-sales service. Highly recommend!"</p>
+                <p class="testimonial-author">— Michael Chen</p>
+            </div>
+            <div class="testimonial-card">
+                <div class="testimonial-rating">⭐⭐⭐⭐⭐</div>
+                <p class="testimonial-text">"I've bought three cars from Matthew's over the years. They never disappoint! Quality vehicles and honest dealings every single time."</p>
+                <p class="testimonial-author">— David Williams</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cart Modal -->
+    <div id="cartModal" class="modal">
+        <div class="modal-content cart-modal-content">
+            <div class="modal-header">
+                <a href="#" class="close-modal">&times;</a>
+                <h2>🛒 Your Shopping Cart</h2>
+                <p>Review your selected vehicles</p>
+            </div>
+            <div class="modal-body">
+                <div class="cart-item">
+                    <div class="cart-item-info">
+                        <div class="cart-item-name">Tesla Model S</div>
+                        <div class="cart-item-price">$89,990</div>
+                    </div>
+                    <a href="#cartModal" class="remove-item">Remove</a>
+                </div>
+
+                <div class="cart-item">
+                    <div class="cart-item-info">
+                        <div class="cart-item-name">BMW M4</div>
+                        <div class="cart-item-price">$74,500</div>
+                    </div>
+                    <a href="#cartModal" class="remove-item">Remove</a>
+                </div>
+
+                <div class="cart-item">
+                    <div class="cart-item-info">
+                        <div class="cart-item-name">Porsche 911</div>
+                        <div class="cart-item-price">$106,100</div>
+                    </div>
+                    <a href="#cartModal" class="remove-item">Remove</a>
+                </div>
+
+                <div class="cart-total">
+                    <div class="cart-total-row">
+                        <h3>Total:</h3>
+                        <div class="total-amount">$270,590</div>
+                    </div>
+                    <button class="btn-checkout">Proceed to Checkout</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Login Modal -->
+    <div id="loginModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <a href="#" class="close-modal">&times;</a>
+                <h2>Welcome Back!</h2>
+                <p>Login to access your account</p>
+            </div>
+            <div class="modal-body">
+                <form>
+                    <div class="form-group">
+                        <label for="login-email">Email Address</label>
+                        <input type="email" id="login-email" placeholder="Enter your email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="login-password">Password</label>
+                        <input type="password" id="login-password" placeholder="Enter your password" required>
+                    </div>
+                    <div class="form-options">
+                        <div class="remember-me">
+                            <input type="checkbox" id="remember">
+                            <label for="remember">Remember me</label>
+                        </div>
+                        <a href="#" class="forgot-password">Forgot Password?</a>
+                    </div>
+                    <button type="submit" class="btn-submit">Login</button>
+                </form>
+                
+                <div class="modal-divider">
+                    <span>OR</span>
+                </div>
+                
+                <div class="modal-link">
+                    Don't have an account? <a href="#signupModal">Sign Up</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sign Up Modal -->
+    <div id="signupModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <a href="#" class="close-modal">&times;</a>
+                <h2>Create Account</h2>
+                <p>Join Matthew's Car Dealership today</p>
+            </div>
+            <div class="modal-body">
+                <form>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="signup-firstname">First Name</label>
+                            <input type="text" id="signup-firstname" placeholder="John" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="signup-lastname">Last Name</label>
+                            <input type="text" id="signup-lastname" placeholder="Doe" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="signup-email">Email Address</label>
+                        <input type="email" id="signup-email" placeholder="john.doe@example.com" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="signup-phone">Phone Number</label>
+                        <input type="tel" id="signup-phone" placeholder="+234 803 765 8652" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="signup-password">Password</label>
+                        <input type="password" id="signup-password" placeholder="Create a strong password" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="confirm-password">Confirm Password</label>
+                        <input type="password" id="confirm-password" placeholder="Re-enter your password" required>
+                    </div>
+                    
+                    <div class="terms">
+                        <input type="checkbox" id="terms" required>
+                        <label for="terms">I agree to the Terms & Conditions and Privacy Policy</label>
+                    </div>
+                    
+                    <button type="submit" class="btn-submit">Create Account</button>
+                </form>
+                
+                <div class="modal-divider">
+                    <span>OR</span>
+                </div>
+                
+                <div class="modal-link">
+                    Already have an account? <a href="#loginModal">Login</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>About Us</h3>
+                <p>Matthew's Car Dealership has been serving customers with premium vehicles and exceptional service for over a decade. We pride ourselves on quality, transparency, and customer satisfaction.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Contact Information</h3>
+                <p>📞 Phone: 09037658652</p>
+                <p>📧 Email: matthew909jeremiah@gmail.com</p>
+                <p>📍 Address: 8 siraokoro street,Abuja</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <a href="#home">Home</a>
+                <a href="#inventory">Inventory</a>
+                <a href="#testimonials">Testimonials</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <div class="footer-section">
+                <h3>Hours of Operation</h3>
+                <p>Monday - Friday: 9:00 AM - 7:00 PM</p>
+                <p>Saturday: 10:00 AM - 6:00 PM</p>
+                <p>Sunday: Closed</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Matthew's Car Dealership. All rights reserved.</p>
+        </div>
+    </footer>
+
+
+</body>
+</html>
